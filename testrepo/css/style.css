@@ -1,0 +1,73 @@
+/* --- Global & Login Page Styles --- */
+body {
+    background-color: #f8f9fa;
+}
+
+.login-container, .signup-container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.signature-pad {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: crosshair;
+}
+
+/* --- Modern GRADIENT Navbar Enhancement --- */
+
+/* Main navbar container with the gradient background */
+.app-navbar {
+    /* The Gradient: Starts light grey, fades to medium grey, then finishes as dark slate blue */
+    background: linear-gradient(to right,  #f0f2f5 0%, #e9ecef 0%, #2c3e50 75%);
+    padding: 0.75rem 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* The logo and brand name area */
+.app-navbar .navbar-brand {
+    display: flex;
+    align-items: center;
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* Style for the logo image */
+.app-navbar .navbar-brand img {
+    height: 35px; /* Adjust height as needed */
+    margin-right: 12px;
+}
+
+/* NEW: Specific class for the brand text on the LIGHT side */
+.navbar-brand-text {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #343a40 !important; /* A dark color to be visible on the light background */
+}
+
+
+/* --- User Dropdown Menu (on the DARK side) --- */
+
+/* Style for the dropdown link (e.g., "Welcome, admin") */
+.user-dropdown .nav-link {
+    color: #ecf0f1 !important; /* A light, soft white for readability on the dark background */
+    font-weight: 500;
+}
+.user-dropdown .nav-link:hover {
+    color: #ffffff !important;
+}
+
+/* Style for the popup dropdown menu */
+.user-dropdown .dropdown-menu {
+    border: none;
+    border-radius: .3rem;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+.user-dropdown .dropdown-menu i {
+    margin-right: 10px;
+    width: 20px;
+}
